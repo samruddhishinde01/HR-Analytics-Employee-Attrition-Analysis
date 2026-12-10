@@ -33,19 +33,19 @@ This project analyzes employee attrition to understand workforce trends and expl
 
 Provides an overview of employee demographics, department distribution, age, gender, and job roles.
 
-![Employee Overview](Dashboard1.png)
+![Employee Overview](Dashboard_screenshots/Dashboard1.png)
 
 ### 2. Employee Attrition Analysis
 
 Explores employee attrition by department, job role, overtime, age, and years at the company.
 
-![Employee Attrition Analysis](Dashboard2.png)
+![Employee Attrition Analysis](Dashboard_screenshots/Dashboard2.png)
 
 ### 3. Employee Satisfaction & Career Growth
 
 Examines job satisfaction, environment satisfaction, work-life balance, training, and promotion-related metrics.
 
-![Employee Satisfaction and Career Growth](Dashboard3.png)
+![Employee Satisfaction and Career Growth](Dashboard_screenshots/Dashboard3.png)
 
 
 ##  Key Analysis
